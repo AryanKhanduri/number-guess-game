@@ -1,0 +1,89 @@
+body {
+    background: #1e1e2f;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#wrapper {
+    background: #2d2d44;
+    width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.game-icon {
+    font-size: 50px;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+}
+
+#guess {
+    display: block;
+    margin-top: 20px;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.guessField {
+    width: 200px;
+    height: 50px;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: none;
+}
+
+.guessSubmit,
+.reset {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.guessSubmit {
+    background: #4caf50;
+    color: white;
+}
+
+.guessSubmit:hover {
+    background: #45a049;
+}
+
+.reset {
+    background: #ff9800;
+    color: white;
+}
+
+.reset:hover {
+    background: #f57c00;
+}
+
+.resultParas {
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+.lowOrHi {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
